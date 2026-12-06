@@ -1778,3 +1778,704 @@ button, input, select { font-family: inherit; }
 }
 
 .print-brand-header { display: none; }
+
+/* ==========================================================================
+   V2.0 Additions: 5-Language Switcher, Global Expo Spotlight, Honors,
+   Video Hub & Authorized Dealer Portal (with A4 Quote Print Sheet)
+   ========================================================================== */
+.lang-dropdown {
+  position: relative;
+}
+
+.lang-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 148px;
+  background: #ffffff;
+  color: var(--ink-900);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  padding: 6px;
+  box-shadow: 0 14px 36px rgba(9, 22, 14, 0.18);
+  display: none;
+  z-index: 90;
+}
+
+.lang-dropdown.open .lang-menu {
+  display: grid;
+  gap: 2px;
+}
+
+.lang-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 550;
+  color: var(--ink-700);
+  transition: background 0.15s;
+}
+
+.lang-opt:hover { background: var(--paper-50); color: var(--ink-900); }
+.lang-opt.active { background: var(--goke-green-soft); color: var(--canopy-900); font-weight: 700; }
+.lang-opt code { font-family: var(--font-mono); font-size: 11px; color: var(--ink-400); }
+
+.nav-dealer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(166, 212, 72, 0.16);
+  border: 1px solid rgba(166, 212, 72, 0.45);
+  color: var(--goke-green-bright);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.2s var(--ease-expo);
+}
+
+.nav-dealer-btn svg { width: 14px; height: 14px; }
+.nav-dealer-btn:hover { background: var(--goke-green-bright); color: var(--canopy-950); }
+
+.header-light .nav-dealer-btn {
+  background: var(--canopy-900);
+  border-color: var(--canopy-900);
+  color: var(--goke-green-bright);
+}
+.header-light .nav-dealer-btn:hover { background: var(--canopy-800); }
+
+/* Homepage Global Expo & Frontier News Spotlight */
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.spotlight-lead {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: #ffffff;
+  transition: border-color 0.24s var(--ease-expo);
+}
+.spotlight-lead:hover { border-color: var(--canopy-900); }
+
+.spotlight-lead-media {
+  aspect-ratio: 16 / 9;
+  background: var(--paper-100);
+  overflow: hidden;
+  position: relative;
+}
+.spotlight-lead-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-expo);
+}
+.spotlight-lead:hover .spotlight-lead-media img { transform: scale(1.035); }
+
+.spotlight-lead-body {
+  padding: 24px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.spotlight-lead-body h3 {
+  margin: 10px 0 10px;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.spotlight-lead-body p {
+  margin: 0 0 16px;
+  color: var(--ink-500);
+  font-size: 14.5px;
+  line-height: 1.65;
+  flex: 1;
+}
+
+.spotlight-rail {
+  display: grid;
+  gap: 12px;
+}
+
+.spotlight-item {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  align-items: center;
+  transition: border-color 0.2s var(--ease-expo);
+}
+.spotlight-item:hover { border-color: var(--canopy-900); }
+
+.spotlight-item-thumb {
+  width: 120px;
+  height: 82px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--paper-100);
+}
+.spotlight-item-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+.spotlight-item h4 {
+  margin: 6px 0 4px;
+  font-size: 14.5px;
+  font-weight: 650;
+  line-height: 1.38;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.news-meta-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  color: var(--ink-400);
+  font-variant-numeric: tabular-nums;
+}
+
+.news-tag {
+  display: inline-flex;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 650;
+  background: var(--goke-green-soft);
+  color: var(--canopy-900);
+}
+.news-tag.tag-exhibition { background: #e3f0fa; color: #103c66; }
+.news-tag.tag-award { background: #fdf0d5; color: #6c4400; }
+.news-tag.tag-launch { background: var(--canopy-900); color: var(--goke-green-bright); }
+.news-tag.tag-frontier { background: #e9f4eb; color: #134725; }
+.news-tag.tag-course { background: #ede8f7; color: #3a1f6e; }
+
+.spotlight-bottom-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* Band Banner (Honors / Videos / Dealer CTA) */
+.authority-band {
+  background: var(--canopy-900);
+  color: #f4f7f2;
+  padding: 52px 0;
+}
+
+.authority-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.ip-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ip-cell {
+  background: var(--canopy-800);
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.ip-cell strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--goke-green-bright);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.ip-cell span {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--canopy-tint);
+}
+
+/* Honors Timeline & Certificate Wall */
+.timeline-ledger {
+  border-top: 1px solid var(--line-strong);
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 128px 110px minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: baseline;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line-subtle);
+}
+
+.timeline-year {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--canopy-900);
+  font-variant-numeric: tabular-nums;
+}
+
+.timeline-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-900);
+  line-height: 1.5;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cert-card {
+  background: #ffffff;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.cert-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--paper-50);
+  padding: 12px;
+}
+
+/* News Grid & Article Detail */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: #ffffff;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s var(--ease-expo), transform 0.2s var(--ease-expo);
+}
+.news-card:hover { border-color: var(--canopy-900); transform: translateY(-2px); }
+
+.news-card-media {
+  aspect-ratio: 16 / 10;
+  background: var(--paper-100);
+  overflow: hidden;
+}
+.news-card-media img { width: 100%; height: 100%; object-fit: cover; }
+
+.news-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.news-card-body h3 {
+  margin: 8px 0 8px;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.news-card-body p {
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  color: var(--ink-500);
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.article-prose {
+  max-width: 74ch;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.82;
+  color: var(--ink-700);
+}
+.article-prose p { margin: 0 0 18px; }
+.article-prose figure {
+  margin: 26px 0;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--paper-50);
+}
+.article-prose figure img { width: 100%; height: auto; object-fit: contain; }
+
+/* Video Hub */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.video-card {
+  background: #ffffff;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.22s var(--ease-expo);
+}
+.video-card:hover { border-color: var(--canopy-900); }
+.video-card.video-pending { border-style: dashed; background: var(--paper-50); }
+
+.video-poster {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--canopy-950);
+  overflow: hidden;
+  cursor: pointer;
+}
+.video-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+  transition: transform 0.4s var(--ease-expo), opacity 0.3s;
+}
+.video-card:hover .video-poster img { transform: scale(1.04); opacity: 0.78; }
+
+.play-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(13, 31, 20, 0.88);
+  color: var(--goke-green-bright);
+  border: 1.5px solid var(--goke-green-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.play-badge svg { width: 22px; height: 22px; margin-left: 2px; }
+
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(9, 22, 14, 0.94);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.video-modal.open { display: flex; }
+.video-modal-box {
+  width: 100%;
+  max-width: 980px;
+}
+.video-modal video {
+  width: 100%;
+  max-height: 76vh;
+  border-radius: var(--radius-md);
+  background: #000000;
+}
+
+/* ==========================================================================
+   Authorized Dealer Portal & Quotation Builder
+   ========================================================================== */
+.dealer-gate {
+  min-height: calc(100vh - var(--nav-h));
+  background: var(--canopy-900);
+  color: #f4f7f2;
+  display: flex;
+  align-items: center;
+  padding: 56px 0;
+}
+
+.dealer-gate-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.login-panel {
+  background: #ffffff;
+  color: var(--ink-900);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+}
+
+.login-panel h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-700);
+  margin-bottom: 6px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper-50);
+  font-size: 14px;
+  color: var(--ink-900);
+  transition: border-color 0.2s, background 0.2s;
+}
+.form-control:focus { outline: none; border-color: var(--canopy-900); background: #ffffff; }
+
+.demo-accounts-box {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--paper-50);
+  border: 1px solid var(--line-subtle);
+  font-size: 12.5px;
+}
+
+.demo-fill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.demo-fill-btn {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  color: var(--canopy-900);
+}
+.demo-fill-btn:hover { background: var(--canopy-900); color: var(--goke-green-bright); border-color: var(--canopy-900); }
+
+.dealer-workspace {
+  padding: 32px 0 72px;
+  background: var(--paper-50);
+  min-height: calc(100vh - var(--nav-h));
+}
+
+.dealer-notice {
+  background: #fff8e6;
+  border: 1px solid #e6c97a;
+  color: #5c4200;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dealer-topbar {
+  background: var(--canopy-900);
+  color: #f4f7f2;
+  border-radius: var(--radius-lg);
+  padding: 22px 26px;
+  margin-bottom: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dealer-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.dealer-panel {
+  background: #ffffff;
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+}
+
+.price-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 6px;
+  border: 1px solid var(--paper-100);
+  background: #ffffff;
+}
+
+.price-msrp {
+  font-family: var(--font-mono);
+  color: var(--ink-500);
+  font-variant-numeric: tabular-nums;
+}
+
+.price-net {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--canopy-900);
+  font-variant-numeric: tabular-nums;
+}
+
+.price-margin {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  background: var(--goke-green-soft);
+  color: var(--goke-green-dark);
+}
+
+.quote-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.quote-kpi {
+  background: var(--paper-50);
+  border: 1px solid var(--line-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+}
+.quote-kpi strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--canopy-900);
+  font-variant-numeric: tabular-nums;
+}
+.quote-kpi span { font-size: 12.5px; color: var(--ink-500); }
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+/* Official Printable A4 Customer Quotation Sheet (Hides Dealer Net Cost!) */
+#print-quote-sheet { display: none; }
+
+@media print {
+  body.printing-quote > *:not(#print-quote-sheet) { display: none !important; }
+  body.printing-quote #print-quote-sheet {
+    display: block !important;
+    padding: 0;
+    background: #ffffff;
+    color: #111c15;
+    font-size: 10pt;
+  }
+  .pq-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #0d1f14;
+    margin-bottom: 18px;
+  }
+  .pq-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 18px;
+    padding: 12px;
+    background: #f6f7f3 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    border-radius: 6px;
+  }
+}
+
+@media (max-width: 1020px) {
+  .spotlight-grid,
+  .authority-grid,
+  .dealer-gate-grid { grid-template-columns: 1fr; }
+  .spotlight-bottom-row,
+  .news-grid,
+  .video-grid,
+  .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ip-metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .timeline-row { grid-template-columns: 96px minmax(0, 1fr); gap: 8px 14px; }
+}
+
+@media (max-width: 640px) {
+  .spotlight-bottom-row,
+  .news-grid,
+  .video-grid,
+  .cert-grid,
+  .quote-kpi-row,
+  .form-grid-2,
+  .form-grid-3 { grid-template-columns: 1fr; }
+  .spotlight-item { grid-template-columns: 1fr; }
+  .spotlight-item-thumb { width: 100%; height: 150px; }
+  .login-panel { padding: 24px 20px; }
+}

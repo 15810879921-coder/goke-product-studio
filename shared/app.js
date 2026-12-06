@@ -358,3 +358,121 @@
     initPrintButtons();
   });
 })();
+
+/* ==========================================================================
+   V2.0 Interactive Helpers: 5-Language Dropdown, News Filter & Video Modal
+   ========================================================================== */
+(function () {
+  "use strict";
+
+  document.addEventListener("DOMContentLoaded", () => {
+    // 1. 5-Language dropdown menu
+    document.querySelectorAll("[data-lang-dropdown]").forEach((dd) => {
+      const btn = dd.querySelector("[data-lang-toggle]");
+      if (!btn) return;
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        dd.classList.toggle("open");
+      });
+    });
+    document.addEventListener("click", () => {
+      document.querySelectorAll("[data-lang-dropdown].open").forEach((dd) => dd.classList.remove("open"));
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        document.querySelectorAll("[data-lang-dropdown].open").forEach((dd) => dd.classList.remove("open"));
+      }
+    });
+
+    // 2. News & Global Expo Center filtering
+    const newsGrid = document.querySelector("[data-news-grid]");
+    if (newsGrid) {
+      const cards = Array.from(newsGrid.querySelectorAll("[data-news-card]"));
+      const tabs = Array.from(document.querySelectorAll("[data-news-tab]"));
+      const search = document.querySelector("[data-news-search]");
+      const countEl = document.querySelector("[data-news-count]");
+      const onlyBodyBtn = document.querySelector("[data-news-onlybody]");
+      let activeTag = "all";
+      let onlyBody = false;
+
+      const hp = new URLSearchParams((location.hash || "").replace(/^#/, ""));
+      if (hp.get("tag") && tabs.some((t) => t.dataset.newsTab === hp.get("tag"))) {
+        activeTag = hp.get("tag");
+      }
+
+      function applyNews() {
+        const q = (search ? search.value : "").trim().toLowerCase();
+        let vis = 0;
+        cards.forEach((c) => {
+          const tags = (c.dataset.tags || "").split(",");
+          const okTag = activeTag === "all" || tags.includes(activeTag);
+          const okBody = !onlyBody || c.dataset.hasbody === "1";
+          const okQ = !q || (c.dataset.search || "").toLowerCase().includes(q);
+          const show = okTag && okBody && okQ;
+          c.style.display = show ? "" : "none";
+          if (show) vis++;
+        });
+        tabs.forEach((t) => t.classList.toggle("active", t.dataset.newsTab === activeTag));
+        if (onlyBodyBtn) onlyBodyBtn.classList.toggle("active", onlyBody);
+        if (countEl) {
+          const tpl = countEl.dataset.tpl || "{n} / {total}";
+          countEl.textContent = tpl.replace("{n}", String(vis)).replace("{total}", String(cards.length));
+        }
+      }
+
+      tabs.forEach((t) => t.addEventListener("click", () => { activeTag = t.dataset.newsTab; applyNews(); }));
+      if (search) search.addEventListener("input", applyNews);
+      if (onlyBodyBtn) onlyBodyBtn.addEventListener("click", () => { onlyBody = !onlyBody; applyNews(); });
+      applyNews();
+    }
+
+    // 3. Scenario Video Hub filter & modal player
+    const vGrid = document.querySelector("[data-video-grid]");
+    if (vGrid) {
+      const cards = Array.from(vGrid.querySelectorAll("[data-video-card]"));
+      const tabs = Array.from(document.querySelectorAll("[data-vscene-tab]"));
+      let activeScene = "all";
+      function applyVid() {
+        cards.forEach((c) => {
+          c.style.display = activeScene === "all" || c.dataset.scene === activeScene ? "" : "none";
+        });
+        tabs.forEach((t) => t.classList.toggle("active", t.dataset.vsceneTab === activeScene));
+      }
+      tabs.forEach((t) => t.addEventListener("click", () => { activeScene = t.dataset.vsceneTab; applyVid(); }));
+      applyVid();
+    }
+
+    const vModal = document.querySelector("[data-video-modal]");
+    if (vModal) {
+      const player = vModal.querySelector("video");
+      const titleEl = vModal.querySelector("[data-vm-title]");
+      const extEl = vModal.querySelector("[data-vm-ext]");
+      const closeBtn = vModal.querySelector("[data-vm-close]");
+
+      function closeV() {
+        vModal.classList.remove("open");
+        if (player) { player.pause(); player.removeAttribute("src"); player.load(); }
+        document.body.style.overflow = "";
+      }
+
+      document.addEventListener("click", (e) => {
+        const trig = e.target.closest("[data-play-video]");
+        if (!trig) return;
+        const url = trig.dataset.playVideo;
+        if (!url) return;
+        if (titleEl) titleEl.textContent = trig.dataset.videoTitle || "";
+        if (extEl) extEl.href = url;
+        if (player) {
+          player.src = url;
+          player.play().catch(() => {});
+        }
+        vModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeV);
+      vModal.addEventListener("click", (e) => { if (e.target === vModal) closeV(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && vModal.classList.contains("open")) closeV(); });
+    }
+  });
+})();

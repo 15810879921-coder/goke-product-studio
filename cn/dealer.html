@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>授权经销商专属门户 · GROUP GOKE</title>
+  <meta name="description" content="国科农牧直接为全球授权经销商开通账号。登录后即可补全企业信息、查阅市场出厂价（MSRP）与协议经销价，并一键生成中英法德俄五语种 A4 PDF 正式报价单。">
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-lockup" href="../cn/index.html">
+      <img class="brand-logo-img" src="../assets/brand/logo_cn_dark.png" alt="GOKE">
+      <span class="brand-divider"></span>
+      <span class="brand-sub">全球农牧装备 · 数智牧场方案</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="nav-link" href="../cn/index.html">产品矩阵</a>
+      <a class="nav-link" href="../cn/news.html">全球动态与展会</a>
+      <a class="nav-link" href="../cn/honors.html">荣誉与实力</a>
+      <a class="nav-link" href="../cn/videos.html">场景视频</a>
+      <a class="nav-link" href="../cn/gallery-4k.html">4K 工坊</a>
+    </nav>
+    <div class="header-actions">
+      <a class="nav-dealer-btn" href="../cn/dealer.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>经销商入口</span></a>
+      <div class="lang-dropdown" data-lang-dropdown>
+        <button type="button" class="lang-switch" data-lang-toggle style="background:transparent;cursor:pointer;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13 13 0 0 1 0 18"/><path d="M12 3a13 13 0 0 0 0 18"/></svg><span>中文</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px;"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-menu"><a class="lang-opt active" href="../cn/dealer.html"><span>简体中文</span><code>CN</code></a><a class="lang-opt" href="../en/dealer.html"><span>English</span><code>EN</code></a><a class="lang-opt" href="../fr/dealer.html"><span>Français</span><code>FR</code></a><a class="lang-opt" href="../de/dealer.html"><span>Deutsch</span><code>DE</code></a><a class="lang-opt" href="../ru/dealer.html"><span>Русский</span><code>RU</code></a></div>
+      </div>
+    </div>
+  </div>
+</header>
+<div data-dealer-app data-lang="cn" data-prefix="../" data-catalog-url="../shared/dealer_catalog.json" data-i18n="{&quot;gateTitle&quot;: &quot;授权经销商专属门户&quot;, &quot;gateSub&quot;: &quot;国科农牧直接为全球授权经销商开通账号。登录后即可补全企业信息、查阅市场出厂价（MSRP）与协议经销价，并一键生成中英法德俄五语种 A4 PDF 正式报价单。&quot;, &quot;step1&quot;: &quot;1. 使用国科渠道部预发账号密码登录（暂不开放公开注册）&quot;, &quot;step2&quot;: &quot;2. 首次登录补全贵司抬头、税号、联系人与目的港，自动写入报价单&quot;, &quot;step3&quot;: &quot;3. 查阅双价经销目录，自由调价并一键打印五语种正式 PDF 报价单&quot;, &quot;loginTitle&quot;: &quot;经销商账号登录&quot;, &quot;loginHint&quot;: &quot;请输入国科农牧分配的账号与密码&quot;, &quot;userLbl&quot;: &quot;账号 / Username&quot;, &quot;passLbl&quot;: &quot;密码 / Password&quot;, &quot;loginBtn&quot;: &quot;安全登录&quot;, &quot;demoTitle&quot;: &quot;演示体验账号（点击一键填入）&quot;, &quot;applyText&quot;: &quot;尚未开通账号？请联系国科全球渠道部：info@gokeagri.com · 010-56299299&quot;, &quot;errInvalid&quot;: &quot;账号或密码错误，请核对后重试。&quot;, &quot;errDisabled&quot;: &quot;该经销商账号已被国科总部停用。&quot;, &quot;demoBanner&quot;: &quot;第 1 期演示模式：当前价格为结构演示用脱敏参考占位价。第 2 期接入 backend-dealer-api 后端鉴权并导入国科正式价目表后，未登录将严格返回 401 防泄漏。&quot;, &quot;viewArch&quot;: &quot;查看安全架构与排期 →&quot;, &quot;profOk&quot;: &quot;档案已完善&quot;, &quot;profTodo&quot;: &quot;请补全企业档案&quot;, &quot;accLabel&quot;: &quot;当前账号&quot;, &quot;logout&quot;: &quot;退出登录&quot;, &quot;tabCatalog&quot;: &quot;经销目录与双价表&quot;, &quot;tabQuote&quot;: &quot;自助报价单&quot;, &quot;tabProfile&quot;: &quot;经销商档案补全&quot;, &quot;tabHistory&quot;: &quot;历史报价记录&quot;, &quot;tabAdmin&quot;: &quot;国科开户管理&quot;, &quot;allCats&quot;: &quot;全部系列&quot;, &quot;searchPh&quot;: &quot;搜索 SKU、型号或产品名（如 9ZTL / Dobermann / 9JGL）...&quot;, &quot;exportCsv&quot;: &quot;导出 Excel / CSV&quot;, &quot;gotoQuote&quot;: &quot;去生成报价单&quot;, &quot;thImg&quot;: &quot;图片&quot;, &quot;thProduct&quot;: &quot;产品名称与型号&quot;, &quot;thMsrp&quot;: &quot;市场出厂价&quot;, &quot;thNet&quot;: &quot;经销商协议价&quot;, &quot;thMargin&quot;: &quot;毛利空间&quot;, &quot;thLead&quot;: &quot;交期&quot;, &quot;thAct&quot;: &quot;操作&quot;, &quot;thQty&quot;: &quot;数量&quot;, &quot;thCustPrice&quot;: &quot;对客报价单价&quot;, &quot;thSub&quot;: &quot;小计&quot;, &quot;addQuote&quot;: &quot;+ 加入报价&quot;, &quot;added&quot;: &quot;已加入&quot;, &quot;emptyQuote&quot;: &quot;报价单暂未添加设备&quot;, &quot;emptyQuoteSub&quot;: &quot;请先在「经销目录与双价表」中勾选需要报价的整机或备件。&quot;, &quot;kpiCost&quot;: &quot;我的经销采购成本（仅自己可见 · 打印自动隐藏）&quot;, &quot;kpiCust&quot;: &quot;对客设备报价小计&quot;, &quot;kpiProfit&quot;: &quot;预估毛利额 / 毛利率&quot;, &quot;quickMarkup&quot;: &quot;一键对客定价策略&quot;, &quot;useMsrp&quot;: &quot;按市场出厂价 MSRP&quot;, &quot;fCustName&quot;: &quot;终端客户公司抬头&quot;, &quot;fCustContact&quot;: &quot;客户联系人 / 邮箱&quot;, &quot;fQuoteLang&quot;: &quot;PDF 报价单语种（5 语可选）&quot;, &quot;fIncoterm&quot;: &quot;贸易术语&quot;, &quot;fFreight&quot;: &quot;运费及保险&quot;, &quot;fTax&quot;: &quot;税率&quot;, &quot;fValid&quot;: &quot;报价有效期&quot;, &quot;fPay&quot;: &quot;付款条款&quot;, &quot;fNote&quot;: &quot;补充备注&quot;, &quot;btnPrintPdf&quot;: &quot;打印 / 导出 A4 PDF 正式报价单&quot;, &quot;btnSaveQuote&quot;: &quot;保存报价记录&quot;, &quot;btnClear&quot;: &quot;清空&quot;, &quot;savedMsg&quot;: &quot;报价单已保存：&quot;, &quot;profHeading&quot;: &quot;补全授权经销商企业档案&quot;, &quot;profSub&quot;: &quot;完善后的公司名称、税号、联系人与地址将自动印制在每份对外 PDF 报价单页眉与签章区。&quot;, &quot;pCompany&quot;: &quot;公司全称&quot;, &quot;pCountry&quot;: &quot;国家 / 地区&quot;, &quot;pTax&quot;: &quot;税号 / VAT / 营业执照号&quot;, &quot;pContact&quot;: &quot;业务联系人&quot;, &quot;pPhone&quot;: &quot;电话 / 微信 / WhatsApp&quot;, &quot;pEmail&quot;: &quot;业务邮箱&quot;, &quot;pPort&quot;: &quot;默认目的港&quot;, &quot;pCurrency&quot;: &quot;默认结算币种&quot;, &quot;pAddr&quot;: &quot;公司详细地址&quot;, &quot;pNewPwd&quot;: &quot;修改登录密码（留空则保持不变）&quot;, &quot;btnSaveProf&quot;: &quot;保存档案并进入经销目录&quot;, &quot;profSaved&quot;: &quot;档案已保存！正在跳转经销目录...&quot;, &quot;noHistory&quot;: &quot;暂无历史报价记录，在「自助报价单」点击保存即可留档。&quot;, &quot;reprint&quot;: &quot;重打 PDF&quot;, &quot;reload&quot;: &quot;载入编辑&quot;, &quot;adminTitle&quot;: &quot;国科总部 · 经销商账号预开与启停管理（演示原型）&quot;, &quot;adminCreate&quot;: &quot;开通经销商账号&quot;, &quot;cats&quot;: {&quot;robots&quot;: &quot;智能农牧机器人&quot;, &quot;tmr&quot;: &quot;TMR 饲喂与饲料制备&quot;, &quot;smart&quot;: &quot;智慧牧场与 AIoT&quot;, &quot;barn&quot;: &quot;牧场设施与挤奶装备&quot;, &quot;env&quot;: &quot;环境工程与粪水处理&quot;, &quot;planning&quot;: &quot;牧场规划与安全平台&quot;, &quot;accessories&quot;: &quot;原厂精密备件库&quot;}}">
+  <section id="dealer-gate" class="dealer-gate">
+    <div class="container dealer-gate-grid">
+      <div>
+        <h1 class="hero-title">授权经销商专属门户</h1>
+        <p class="hero-subtitle">国科农牧直接为全球授权经销商开通账号。登录后即可补全企业信息、查阅市场出厂价（MSRP）与协议经销价，并一键生成中英法德俄五语种 A4 PDF 正式报价单。</p>
+        <div style="display:grid;gap:12px;margin-top:28px;color:#e6eee8;font-size:14.5px;">
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">1. 使用国科渠道部预发账号密码登录（暂不开放公开注册）</div>
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">2. 首次登录补全贵司抬头、税号、联系人与目的港，自动写入报价单</div>
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">3. 查阅双价经销目录，自由调价并一键打印五语种正式 PDF 报价单</div>
+        </div>
+      </div>
+
+      <div class="login-panel">
+        <h2>经销商账号登录</h2>
+        <p style="margin:0 0 22px;font-size:13.5px;color:var(--ink-500);">请输入国科农牧分配的账号与密码</p>
+        <form id="dealer-login-form">
+          <div class="form-group">
+            <label for="inp-user">账号 / Username</label>
+            <input id="inp-user" required autocomplete="username" class="form-control" placeholder="dealer-demo">
+          </div>
+          <div class="form-group">
+            <label for="inp-pass">密码 / Password</label>
+            <input id="inp-pass" type="password" required autocomplete="current-password" class="form-control" placeholder="••••••••">
+          </div>
+          <div id="dealer-login-err" style="color:var(--signal-red);font-size:13px;font-weight:600;margin-bottom:12px;min-height:18px;"></div>
+          <button type="submit" class="btn btn-dark" style="width:100%;padding:13px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>安全登录</span></button>
+        </form>
+
+        <div class="demo-accounts-box">
+          <strong>演示体验账号（点击一键填入）</strong>
+          <div class="demo-fill-row">
+            <button type="button" class="demo-fill-btn" data-fill-acc="dealer-demo|goke2026">dealer-demo (CNY · 待补资料)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="eu-dealer|Goke@2026">eu-dealer (EUR · Tier-A)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="ru-dealer|Goke@2026">ru-dealer (RUB · Tier-B)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="goke-admin|Admin@2026">goke-admin (HQ 开户)</button>
+          </div>
+        </div>
+        <p style="margin:18px 0 0;font-size:12.5px;color:var(--ink-400);">尚未开通账号？请联系国科全球渠道部：info@gokeagri.com · 010-56299299</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dealer-workspace" class="dealer-workspace" style="display:none;"></section>
+</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="brand-logo-img" src="../assets/brand/logo_cn_dark.png" alt="GOKE">
+        <p>北京国科诚泰农牧设备有限公司 — 北京国科诚泰农牧设备有限公司深耕行业 20 余年，服务全球 30+ 省市与海外规模化牧场。覆盖 189 款双/五语智能机器人、TMR 中央厨房、智慧牧场 AIoT、环保工程与原厂备件，配套 497 张真实 3840×3840 纯白底 4K 数字资产。…</p>
+        <div style="font-size:12.5px;color:var(--canopy-tint);"><a href="../cn/index.html">简体中文</a> · <a href="../en/index.html">English</a> · <a href="../fr/index.html">Français</a> · <a href="../de/index.html">Deutsch</a> · <a href="../ru/index.html">Русский</a></div>
+      </div>
+      <div class="footer-col">
+        <h4>导航与数字资产</h4>
+        <ul>
+          <li><a href="../cn/index.html">产品矩阵 (189)</a></li>
+          <li><a href="../cn/news.html">全球动态与展会 (277)</a></li>
+          <li><a href="../cn/honors.html">荣誉与实力</a></li>
+          <li><a href="../cn/videos.html">场景视频 (24)</a></li>
+          <li><a href="../cn/gallery-4k.html">4K 工坊 (497)</a></li>
+          <li><a href="../cn/dealer.html">经销商入口</a></li>
+          <li><a href="../assets/brand/GOKE_Farm_Integrated_Solutions.pdf" target="_blank" rel="noopener">画册 PDF</a></li>
+          <li><a href="../roadmap.html" target="_blank" rel="noopener">V2.0 分期排期与架构方案页</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系国科农牧</h4>
+        <ul>
+          <li>Tel: 010-56299299 · 400-698-2588</li>
+          <li>24/7: +86 139-1000-9918</li>
+          <li>Email: info@gokeagri.com · WeChat: gokeagri</li>
+          <li>北京市顺义区 Max 泰达科技园 28 号楼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2008–2026 北京国科诚泰农牧设备有限公司 · 京ICP备11025087号-3</span>
+      <span>数据源自国科农牧官网（www.gokeagri.com）。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" data-lightbox role="dialog" aria-modal="true">
+  <div class="lightbox-bar">
+    <strong data-lightbox-title></strong>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <a class="btn btn-primary btn-sm" data-lightbox-dl href="#" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>下载高清原图</span></a>
+      <button type="button" class="btn btn-outline-light btn-sm" data-lightbox-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>关闭</span></button>
+    </div>
+  </div>
+  <div class="lightbox-canvas"><img data-lightbox-img alt=""></div>
+</div>
+<div class="video-modal" data-video-modal role="dialog" aria-modal="true">
+  <div class="video-modal-box">
+    <div class="lightbox-bar">
+      <strong data-vm-title></strong>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a class="btn btn-outline-light btn-sm" data-vm-ext href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span>MP4</span></a>
+        <button type="button" class="btn btn-primary btn-sm" data-vm-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>关闭</span></button>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata"></video>
+  </div>
+</div>
+<script src="../shared/app.js"></script>
+<script src="../shared/dealer.js"></script>
+</body>
+</html>

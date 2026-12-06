@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портал официальных дилеров · GROUP GOKE</title>
+  <meta name="description" content="Учётные записи выдаются напрямую GROUP GOKE. Войдите, чтобы заполнить карточку компании, увидеть заводские (MSRP) и дилерские цены и сформировать КП в PDF A4 на 5 языках.">
+  <link rel="stylesheet" href="../shared/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-lockup" href="../ru/index.html">
+      <img class="brand-logo-img" src="../assets/brand/logo_en_dark.png" alt="GOKE">
+      <span class="brand-divider"></span>
+      <span class="brand-sub">Оборудование для животноводства и AIoT</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="nav-link" href="../ru/index.html">Каталог</a>
+      <a class="nav-link" href="../ru/news.html">Выставки и новости</a>
+      <a class="nav-link" href="../ru/honors.html">Награды</a>
+      <a class="nav-link" href="../ru/videos.html">Видео</a>
+      <a class="nav-link" href="../ru/gallery-4k.html">4K-студия</a>
+    </nav>
+    <div class="header-actions">
+      <a class="nav-dealer-btn" href="../ru/dealer.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Портал дилеров</span></a>
+      <div class="lang-dropdown" data-lang-dropdown>
+        <button type="button" class="lang-switch" data-lang-toggle style="background:transparent;cursor:pointer;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13 13 0 0 1 0 18"/><path d="M12 3a13 13 0 0 0 0 18"/></svg><span>RU</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px;"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-menu"><a class="lang-opt" href="../cn/dealer.html"><span>简体中文</span><code>CN</code></a><a class="lang-opt" href="../en/dealer.html"><span>English</span><code>EN</code></a><a class="lang-opt" href="../fr/dealer.html"><span>Français</span><code>FR</code></a><a class="lang-opt" href="../de/dealer.html"><span>Deutsch</span><code>DE</code></a><a class="lang-opt active" href="../ru/dealer.html"><span>Русский</span><code>RU</code></a></div>
+      </div>
+    </div>
+  </div>
+</header>
+<div data-dealer-app data-lang="ru" data-prefix="../" data-catalog-url="../shared/dealer_catalog.json" data-i18n="{&quot;gateTitle&quot;: &quot;Портал официальных дилеров&quot;, &quot;gateSub&quot;: &quot;Учётные записи выдаются напрямую GROUP GOKE. Войдите, чтобы заполнить карточку компании, увидеть заводские (MSRP) и дилерские цены и сформировать КП в PDF A4 на 5 языках.&quot;, &quot;step1&quot;: &quot;1. Вход по логину и паролю от GOKE (без открытой регистрации)&quot;, &quot;step2&quot;: &quot;2. Заполните реквизиты, ИНН и порт доставки для бланков КП&quot;, &quot;step3&quot;: &quot;3. Просматривайте двойной прайс-лист и печатайте КП на 5 языках&quot;, &quot;loginTitle&quot;: &quot;Вход для дилеров&quot;, &quot;loginHint&quot;: &quot;Введите логин и пароль, выданные отделом каналов GOKE&quot;, &quot;userLbl&quot;: &quot;Логин&quot;, &quot;passLbl&quot;: &quot;Пароль&quot;, &quot;loginBtn&quot;: &quot;Войти&quot;, &quot;demoTitle&quot;: &quot;Демо-аккаунты (нажмите для автозаполнения)&quot;, &quot;applyText&quot;: &quot;По вопросам дилерства: info@gokeagri.com · +86 10 56299299&quot;, &quot;errInvalid&quot;: &quot;Неверный логин или пароль.&quot;, &quot;errDisabled&quot;: &quot;Аккаунт отключён штаб-квартирой GOKE.&quot;, &quot;demoBanner&quot;: &quot;Демо-режим (Этап 1): указаны условные цены для проверки интерфейса. На Этапе 2 реальные цены защищаются через серверный API (backend-dealer-api).&quot;, &quot;viewArch&quot;: &quot;Архитектура и сроки →&quot;, &quot;profOk&quot;: &quot;Профиль заполнен&quot;, &quot;profTodo&quot;: &quot;Заполните профиль&quot;, &quot;accLabel&quot;: &quot;Аккаунт&quot;, &quot;logout&quot;: &quot;Выйти&quot;, &quot;tabCatalog&quot;: &quot;Дилерский прайс&quot;, &quot;tabQuote&quot;: &quot;Конструктор КП&quot;, &quot;tabProfile&quot;: &quot;Карточка дилера&quot;, &quot;tabHistory&quot;: &quot;История КП&quot;, &quot;tabAdmin&quot;: &quot;Админ GOKE&quot;, &quot;allCats&quot;: &quot;Все разделы&quot;, &quot;searchPh&quot;: &quot;Поиск по SKU, модели (9ZTL, Dobermann, 9JGL)...&quot;, &quot;exportCsv&quot;: &quot;Экспорт CSV&quot;, &quot;gotoQuote&quot;: &quot;Перейти к КП&quot;, &quot;thImg&quot;: &quot;Фото&quot;, &quot;thProduct&quot;: &quot;Оборудование и модель&quot;, &quot;thMsrp&quot;: &quot;Заводская MSRP&quot;, &quot;thNet&quot;: &quot;Дилерская цена&quot;, &quot;thMargin&quot;: &quot;Маржа&quot;, &quot;thLead&quot;: &quot;Срок&quot;, &quot;thAct&quot;: &quot;Действие&quot;, &quot;thQty&quot;: &quot;Кол-во&quot;, &quot;thCustPrice&quot;: &quot;Цена для клиента&quot;, &quot;thSub&quot;: &quot;Сумма&quot;, &quot;addQuote&quot;: &quot;+ В КП&quot;, &quot;added&quot;: &quot;В КП&quot;, &quot;emptyQuote&quot;: &quot;Список позиций КП пуст&quot;, &quot;emptyQuoteSub&quot;: &quot;Добавьте технику или запчасти из раздела «Дилерский прайс».&quot;, &quot;kpiCost&quot;: &quot;Дилерская себестоимость (скрыта в PDF)&quot;, &quot;kpiCust&quot;: &quot;Сумма для клиента&quot;, &quot;kpiProfit&quot;: &quot;Расчётная прибыль / маржа&quot;, &quot;quickMarkup&quot;: &quot;Быстрая наценка&quot;, &quot;useMsrp&quot;: &quot;По цене MSRP&quot;, &quot;fCustName&quot;: &quot;Компания-клиент&quot;, &quot;fCustContact&quot;: &quot;Контакт / Email&quot;, &quot;fQuoteLang&quot;: &quot;Язык PDF-документа&quot;, &quot;fIncoterm&quot;: &quot;Инкотермс&quot;, &quot;fFreight&quot;: &quot;Доставка&quot;, &quot;fTax&quot;: &quot;НДС %&quot;, &quot;fValid&quot;: &quot;Срок действия&quot;, &quot;fPay&quot;: &quot;Условия оплаты&quot;, &quot;fNote&quot;: &quot;Примечание&quot;, &quot;btnPrintPdf&quot;: &quot;Печать / Экспорт КП в PDF A4&quot;, &quot;btnSaveQuote&quot;: &quot;Сохранить КП&quot;, &quot;btnClear&quot;: &quot;Очистить&quot;, &quot;savedMsg&quot;: &quot;КП сохранено: &quot;, &quot;profHeading&quot;: &quot;Заполнение карточки официального дилера&quot;, &quot;profSub&quot;: &quot;Реквизиты автоматически подставляются в шапку и подпись каждого КП.&quot;, &quot;pCompany&quot;: &quot;Название компании&quot;, &quot;pCountry&quot;: &quot;Страна / регион&quot;, &quot;pTax&quot;: &quot;ИНН / VAT&quot;, &quot;pContact&quot;: &quot;Контактное лицо&quot;, &quot;pPhone&quot;: &quot;Телефон / WhatsApp&quot;, &quot;pEmail&quot;: &quot;Рабочий Email&quot;, &quot;pPort&quot;: &quot;Порт назначения&quot;, &quot;pCurrency&quot;: &quot;Валюта по умолчанию&quot;, &quot;pAddr&quot;: &quot;Адрес офиса&quot;, &quot;pNewPwd&quot;: &quot;Новый пароль (необязательно)&quot;, &quot;btnSaveProf&quot;: &quot;Сохранить и открыть прайс&quot;, &quot;profSaved&quot;: &quot;Сохранено!&quot;, &quot;noHistory&quot;: &quot;Сохранённых КП пока нет.&quot;, &quot;reprint&quot;: &quot;PDF&quot;, &quot;reload&quot;: &quot;Загрузить&quot;, &quot;adminTitle&quot;: &quot;Штаб-квартира GOKE · Управление дилерскими аккаунтами&quot;, &quot;adminCreate&quot;: &quot;Создать аккаунт&quot;, &quot;cats&quot;: {&quot;robots&quot;: &quot;Автономные роботы для ферм&quot;, &quot;tmr&quot;: &quot;Кормораздатчики TMR и корма&quot;, &quot;smart&quot;: &quot;Умная ферма и AIoT&quot;, &quot;barn&quot;: &quot;Оборудование ферм и доение&quot;, &quot;env&quot;: &quot;Экология и переработка навоза&quot;, &quot;planning&quot;: &quot;Проектирование и безопасность&quot;, &quot;accessories&quot;: &quot;Оригинальные запчасти OEM&quot;}}">
+  <section id="dealer-gate" class="dealer-gate">
+    <div class="container dealer-gate-grid">
+      <div>
+        <h1 class="hero-title">Портал официальных дилеров</h1>
+        <p class="hero-subtitle">Учётные записи выдаются напрямую GROUP GOKE. Войдите, чтобы заполнить карточку компании, увидеть заводские (MSRP) и дилерские цены и сформировать КП в PDF A4 на 5 языках.</p>
+        <div style="display:grid;gap:12px;margin-top:28px;color:#e6eee8;font-size:14.5px;">
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">1. Вход по логину и паролю от GOKE (без открытой регистрации)</div>
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">2. Заполните реквизиты, ИНН и порт доставки для бланков КП</div>
+          <div style="padding:14px 18px;border:1px solid rgba(255,255,255,0.14);border-radius:10px;background:var(--canopy-800);">3. Просматривайте двойной прайс-лист и печатайте КП на 5 языках</div>
+        </div>
+      </div>
+
+      <div class="login-panel">
+        <h2>Вход для дилеров</h2>
+        <p style="margin:0 0 22px;font-size:13.5px;color:var(--ink-500);">Введите логин и пароль, выданные отделом каналов GOKE</p>
+        <form id="dealer-login-form">
+          <div class="form-group">
+            <label for="inp-user">Логин</label>
+            <input id="inp-user" required autocomplete="username" class="form-control" placeholder="dealer-demo">
+          </div>
+          <div class="form-group">
+            <label for="inp-pass">Пароль</label>
+            <input id="inp-pass" type="password" required autocomplete="current-password" class="form-control" placeholder="••••••••">
+          </div>
+          <div id="dealer-login-err" style="color:var(--signal-red);font-size:13px;font-weight:600;margin-bottom:12px;min-height:18px;"></div>
+          <button type="submit" class="btn btn-dark" style="width:100%;padding:13px;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Войти</span></button>
+        </form>
+
+        <div class="demo-accounts-box">
+          <strong>Демо-аккаунты (нажмите для автозаполнения)</strong>
+          <div class="demo-fill-row">
+            <button type="button" class="demo-fill-btn" data-fill-acc="dealer-demo|goke2026">dealer-demo (CNY · 待补资料)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="eu-dealer|Goke@2026">eu-dealer (EUR · Tier-A)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="ru-dealer|Goke@2026">ru-dealer (RUB · Tier-B)</button>
+            <button type="button" class="demo-fill-btn" data-fill-acc="goke-admin|Admin@2026">goke-admin (HQ 开户)</button>
+          </div>
+        </div>
+        <p style="margin:18px 0 0;font-size:12.5px;color:var(--ink-400);">По вопросам дилерства: info@gokeagri.com · +86 10 56299299</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dealer-workspace" class="dealer-workspace" style="display:none;"></section>
+</div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="brand-logo-img" src="../assets/brand/logo_en_dark.png" alt="GOKE">
+        <p>Beijing Goke Agriculture Machinery Co., Ltd. — Более 20 лет разрабатываем комплексные решения для молочного и мясного скотоводства и овцеводства. 189 автономных роботов, кормокухни TMR, платформы A…</p>
+        <div style="font-size:12.5px;color:var(--canopy-tint);"><a href="../cn/index.html">简体中文</a> · <a href="../en/index.html">English</a> · <a href="../fr/index.html">Français</a> · <a href="../de/index.html">Deutsch</a> · <a href="../ru/index.html">Русский</a></div>
+      </div>
+      <div class="footer-col">
+        <h4>Разделы и ресурсы</h4>
+        <ul>
+          <li><a href="../ru/index.html">Каталог (189)</a></li>
+          <li><a href="../ru/news.html">Выставки и новости (277)</a></li>
+          <li><a href="../ru/honors.html">Награды</a></li>
+          <li><a href="../ru/videos.html">Видео (24)</a></li>
+          <li><a href="../ru/gallery-4k.html">4K-студия (497)</a></li>
+          <li><a href="../ru/dealer.html">Портал дилеров</a></li>
+          <li><a href="../assets/brand/GOKE_Farm_Integrated_Solutions.pdf" target="_blank" rel="noopener">Брошюра PDF</a></li>
+          <li><a href="../roadmap.html" target="_blank" rel="noopener">Дорожная карта V2.0 (Explainer)</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты GROUP GOKE</h4>
+        <ul>
+          <li>Tel: +86 10 56299299 · 400-698-2588</li>
+          <li>24/7: +86 139-1000-9918</li>
+          <li>Email: info@gokeagri.com · WeChat: gokeagri</li>
+          <li>Building 28, Max Teda Technology Park, Shunyi District, Beijing, China</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2008–2026 Beijing Goke Agriculture Machinery Co., Ltd. · 京ICP备11025087号-3</span>
+      <span>Русская редакция создана по отраслевому глоссарию — доступна вычитка через i18n_review_sheet.csv.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" data-lightbox role="dialog" aria-modal="true">
+  <div class="lightbox-bar">
+    <strong data-lightbox-title></strong>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <a class="btn btn-primary btn-sm" data-lightbox-dl href="#" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>Скачать оригинал</span></a>
+      <button type="button" class="btn btn-outline-light btn-sm" data-lightbox-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Закрыть</span></button>
+    </div>
+  </div>
+  <div class="lightbox-canvas"><img data-lightbox-img alt=""></div>
+</div>
+<div class="video-modal" data-video-modal role="dialog" aria-modal="true">
+  <div class="video-modal-box">
+    <div class="lightbox-bar">
+      <strong data-vm-title></strong>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a class="btn btn-outline-light btn-sm" data-vm-ext href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span>MP4</span></a>
+        <button type="button" class="btn btn-primary btn-sm" data-vm-close><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span>Закрыть</span></button>
+      </div>
+    </div>
+    <video controls playsinline preload="metadata"></video>
+  </div>
+</div>
+<script src="../shared/app.js"></script>
+<script src="../shared/dealer.js"></script>
+</body>
+</html>
