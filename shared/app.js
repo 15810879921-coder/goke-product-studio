@@ -474,5 +474,48 @@
       vModal.addEventListener("click", (e) => { if (e.target === vModal) closeV(); });
       document.addEventListener("keydown", (e) => { if (e.key === "Escape" && vModal.classList.contains("open")) closeV(); });
     }
+
+    // 4. One-click copy helper (WeChat ID, etc.)
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-copy-text]");
+      if (!btn) return;
+      const text = btn.dataset.copyText || "";
+      if (!text) return;
+      const done = () => {
+        const label = btn.querySelector("[data-copy-label]") || btn;
+        const orig = btn.dataset.origLabel || label.textContent;
+        btn.dataset.origLabel = orig;
+        label.textContent = btn.dataset.copiedText || "Copied!";
+        btn.classList.add("copied");
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(() => {
+          label.textContent = orig;
+          btn.classList.remove("copied");
+        }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand("copy"); } catch (_) {}
+          document.body.removeChild(ta);
+          done();
+        });
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
   });
 })();
