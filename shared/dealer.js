@@ -677,7 +677,7 @@
     }
 
     function renderProfileTab(box) {
-      box.innerHTML = `<div class="dealer-panel" style="max-width:860px;">
+      box.innerHTML = `<div class="dealer-panel">
         <h3 style="margin:0 0 6px;">${escHtml(T.profHeading)}</h3>
         <p style="margin:0 0 22px;color:var(--ink-500);font-size:14px;">${escHtml(T.profSub)}</p>
         <form id="dealer-prof-form">
